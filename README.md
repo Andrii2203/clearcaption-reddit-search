@@ -10,7 +10,7 @@ It answers from its own continuously updated copy of Reddit, so you need **no Re
 
 ## Install
 ```bash
-pip install requests          # then copy clearcaption_reddit.py, or: pip install clearcaption-reddit (PyPI, coming)
+pip install clearcaption-reddit   # or: pip install requests + copy clearcaption_reddit.py
 export APIFY_TOKEN=...        # free account: https://console.apify.com/sign-up
 ```
 

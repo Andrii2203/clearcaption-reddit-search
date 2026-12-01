@@ -1,3 +1,4 @@
+# 01.12: 0.1.0 опубліковано з ноутбука (scripts/pypi_publish.py, токен акаунта); цей workflow (Trusted Publishing) — запасний, потребує pending publisher на pypi.org.
 # Publishes to PyPI via Trusted Publishing (no passwords) when a tag v* is pushed.
 # PyPI side: pending publisher clearcaption-reddit / Andrii2203 / clearcaption-reddit-search / publish.yml / environment pypi
 name: publish
